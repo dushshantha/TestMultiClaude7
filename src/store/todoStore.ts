@@ -35,3 +35,7 @@ export function remove(id: string): boolean {
   todos.splice(index, 1);
   return true;
 }
+
+export function reset(): void {
+  todos.splice(0, todos.length);
+}
